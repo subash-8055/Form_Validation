@@ -1,0 +1,30 @@
+body {
+  padding: 100px;
+  font-family: Arial, sans-serif;
+  background-color: #e2dde2;
+  color: #110c0c;
+}
+input {
+  margin: 8px;
+  padding: 8px;
+  width: 200px;
+  border-color: #110c0c;
+  border-style: outset;
+}
+button {
+  margin: 10px;
+  padding: 10px;
+  background-color: #28a745;
+  color: rgb(18, 17, 18);
+}
+button:hover {
+  background-color: #0ef466;
+}
+button:disabled {
+  background-color: #117bd8;
+  cursor: not-allowed;
+}
+label {
+  display: block;
+  margin: 10px 5px;
+}
